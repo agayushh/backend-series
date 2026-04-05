@@ -1,0 +1,17 @@
+{
+  "name": "class3",
+  "version": "1.0.0",
+  "main": "class3.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "accessibility": "^3.0.9",
+    "chalk": "^5.4.1",
+    "one-liner-joke": "^1.2.2"
+  }
+}
